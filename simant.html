@@ -1,28 +1,41 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<title>SimAnt Single File (Template)</title>
-<style>
-/* style.css content goes here */
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Play SimAnt (hosted by Dr. Chiu)</title>
+
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        #dos {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+
+    <!-- js-dos style sheet -->
+    <link rel="stylesheet" href="https://v8.js-dos.com/latest/js-dos.css">
+
+    <!-- js-dos -->
+    <script src="https://v8.js-dos.com/latest/js-dos.js"></script>
+    <link rel="stylesheet" href="theme.css">
+    <script src="theme.js" defer></script>
 </head>
 <body>
-<!-- Original index.html UI goes here -->
 
-<script>
-// config.js
-// world.js
-// pheromone.js
-// ant.js
-// colony.js
-// renderer.js
-// ui.js
-// game.js
-//
-// NOTE:
-// The conversation did not include the full contents of every source file.
-// This template shows the correct merge structure for a single-file build.
-</script>
+    <div id="dos"></div>
+
+    <script>
+        // SimAnt (1991, DOS) game bundle.
+        // Put the .jsdos bundle at games/simant.jsdos (same folder as this site),
+        // or replace this with a direct-download URL that allows CORS.
+        Dos(document.getElementById("dos"), {
+            url: "games/simant.jsdos",
+        });
+    </script>
 </body>
 </html>
